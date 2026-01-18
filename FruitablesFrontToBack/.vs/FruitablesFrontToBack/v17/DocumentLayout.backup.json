@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\baloglan\\Desktop\\FruitablesFrontToBack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFA4738-7E00-437A-85B2-8555D3ED3866}|FruitablesFrontToBack\\FruitablesFrontToBack.csproj|c:\\users\\baloglan\\desktop\\fruitablesfronttoback\\fruitablesfronttoback\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFA4738-7E00-437A-85B2-8555D3ED3866}|FruitablesFrontToBack\\FruitablesFrontToBack.csproj|solutionrelative:fruitablesfronttoback\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFA4738-7E00-437A-85B2-8555D3ED3866}|FruitablesFrontToBack\\FruitablesFrontToBack.csproj|c:\\users\\baloglan\\desktop\\fruitablesfronttoback\\fruitablesfronttoback\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8EFA4738-7E00-437A-85B2-8555D3ED3866}|FruitablesFrontToBack\\FruitablesFrontToBack.csproj|solutionrelative:fruitablesfronttoback\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFA4738-7E00-437A-85B2-8555D3ED3866}|FruitablesFrontToBack\\FruitablesFrontToBack.csproj|c:\\users\\baloglan\\desktop\\fruitablesfronttoback\\fruitablesfronttoback\\viewmodels\\accountvms\\resetpasswordvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFA4738-7E00-437A-85B2-8555D3ED3866}|FruitablesFrontToBack\\FruitablesFrontToBack.csproj|solutionrelative:fruitablesfronttoback\\viewmodels\\accountvms\\resetpasswordvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFA4738-7E00-437A-85B2-8555D3ED3866}|FruitablesFrontToBack\\FruitablesFrontToBack.csproj|c:\\users\\baloglan\\desktop\\fruitablesfronttoback\\fruitablesfronttoback\\views\\account\\forgetpasswordinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8EFA4738-7E00-437A-85B2-8555D3ED3866}|FruitablesFrontToBack\\FruitablesFrontToBack.csproj|solutionrelative:fruitablesfronttoback\\views\\account\\forgetpasswordinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFA4738-7E00-437A-85B2-8555D3ED3866}|FruitablesFrontToBack\\FruitablesFrontToBack.csproj|c:\\users\\baloglan\\desktop\\fruitablesfronttoback\\fruitablesfronttoback\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8EFA4738-7E00-437A-85B2-8555D3ED3866}|FruitablesFrontToBack\\FruitablesFrontToBack.csproj|solutionrelative:fruitablesfronttoback\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResetPasswordVM.cs",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\FruitablesFrontToBack\\FruitablesFrontToBack\\ViewModels\\AccountVMs\\ResetPasswordVM.cs",
+              "RelativeDocumentMoniker": "FruitablesFrontToBack\\ViewModels\\AccountVMs\\ResetPasswordVM.cs",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\FruitablesFrontToBack\\FruitablesFrontToBack\\ViewModels\\AccountVMs\\ResetPasswordVM.cs*",
+              "RelativeToolTip": "FruitablesFrontToBack\\ViewModels\\AccountVMs\\ResetPasswordVM.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T14:27:45.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\FruitablesFrontToBack\\FruitablesFrontToBack\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "FruitablesFrontToBack\\Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\FruitablesFrontToBack\\FruitablesFrontToBack\\Views\\Account\\ResetPassword.cshtml*",
+              "RelativeToolTip": "FruitablesFrontToBack\\Views\\Account\\ResetPassword.cshtml*",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwBUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T14:25:45.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ForgetPasswordInfo.cshtml",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\FruitablesFrontToBack\\FruitablesFrontToBack\\Views\\Account\\ForgetPasswordInfo.cshtml",
+              "RelativeDocumentMoniker": "FruitablesFrontToBack\\Views\\Account\\ForgetPasswordInfo.cshtml",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\FruitablesFrontToBack\\FruitablesFrontToBack\\Views\\Account\\ForgetPasswordInfo.cshtml",
+              "RelativeToolTip": "FruitablesFrontToBack\\Views\\Account\\ForgetPasswordInfo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T14:24:55.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\FruitablesFrontToBack\\FruitablesFrontToBack\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "FruitablesFrontToBack\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\FruitablesFrontToBack\\FruitablesFrontToBack\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "FruitablesFrontToBack\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T13:51:39.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\FruitablesFrontToBack\\FruitablesFrontToBack\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "FruitablesFrontToBack\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\FruitablesFrontToBack\\FruitablesFrontToBack\\Controllers\\AccountController.cs*",
+              "RelativeToolTip": "FruitablesFrontToBack\\Controllers\\AccountController.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwBsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T13:51:33.313Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
